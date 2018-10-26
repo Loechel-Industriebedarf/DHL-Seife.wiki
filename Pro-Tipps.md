@@ -9,7 +9,10 @@
 > labels/DATE-TIME-NAME.pdf successfully printed! (The label was successfully printed, everything worked. There is no error, that needs to be fixed)	
 
 ***
-## Other tips and tricks						
+## Other tips and tricks
+
+> The log is your best friend!
+						
 								
 > File->Reload from Disk
 
@@ -20,3 +23,6 @@
 
 
 > Some errors fix themselves after a few minutes/seconds (z.B. Error while connecting to DHL-API! OR Less than 10 seconds passed! Double run!).	
+
+
+> Don't eat soap. Seriously.
