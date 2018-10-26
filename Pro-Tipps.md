@@ -8,7 +8,7 @@
 
 > labels/DATE-TIME-NAME.pdf successfully printed! (The label was successfully printed, everything worked. There is no error, that needs to be fixed)	
 
-***
+
 ## Other tips and tricks
 
 > The log is your best friend!
