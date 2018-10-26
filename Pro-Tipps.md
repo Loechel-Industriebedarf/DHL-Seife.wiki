@@ -6,7 +6,7 @@
 
 > `Long, technical description of the error.`
 
-> labels/DATE-TIME-NAME.pdf successfully printed! (The label was successfully printed, everything worked. There is no error, that needs to be fixed)	
+> labels/DATE-TIME-NAME.pdf successfully printed! (The label was successfully printed, everything worked. There is no error, that needs to be fixed.)	
 
 
 ## Other tips and tricks
