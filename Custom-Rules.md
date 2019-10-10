@@ -7,3 +7,6 @@ If the articles have no weight, the weight is automatically set to 4kg, which is
 
 ## Extra weight for packaging
 If there are no custom packages ("Packetstücke"), 300 grams will be added to the packages weight for packaging material.
+
+## 0.001 rule
+If the weight is 0.001 kilogramms, the weight is set to 4 kilos automatically.
