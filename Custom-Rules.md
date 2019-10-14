@@ -10,3 +10,7 @@ If there are no custom packages ("Packetstücke"), 300 grams will be added to th
 
 ## 0.001 rule
 If the weight is 0.001 kilogramms, the weight is set to 4 kilos automatically.
+
+# Other
+## 3 second rule
+If the program was run, you have to wait 3 seconds until you can run it again. This prevents double printing of labels, when users "accidentally" start the program two or more times.
